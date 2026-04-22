@@ -1,0 +1,145 @@
+Overriding config with config/train_shakespeare_char_training_dur.py:
+# Baseline configuration
+out_dir = 'out-shakespeare-training-dur'
+eval_interval = 250
+eval_iters = 200
+log_interval = 10
+always_save_checkpoint = False
+wandb_log = False
+wandb_project = 'nanoGPT-assignment'
+wandb_run_name = 'training-dur'
+dataset = 'shakespeare_char'
+gradient_accumulation_steps = 1
+batch_size = 64
+block_size = 256
+n_layer = 6
+n_head = 6
+n_embd = 384
+dropout = 0.2
+learning_rate = 1e-3
+max_iters = 1000
+lr_decay_iters = 5000
+min_lr = 1e-4
+beta2 = 0.99
+warmup_iters = 100
+weight_decay = 1e-1
+device = 'cpu' # change to 'cuda' if you have a GPU
+compile = False # set True only on Linux with GPU
+
+tokens per iteration will be: 16,384
+found vocab_size = 65 (inside data/shakespeare_char/meta.pkl)
+Initializing a new model from scratch
+number of parameters: 10.65M
+num decayed parameter tensors: 26, with 10,740,096 parameters
+num non-decayed parameter tensors: 13, with 4,992 parameters
+using fused AdamW: False
+step 0: train loss 4.2874, val loss 4.2823
+iter 0: loss 4.2655, time 263638.46ms, mfu -100.00%
+iter 10: loss 3.1338, time 4409.20ms, mfu 0.08%
+iter 20: loss 2.7556, time 4559.44ms, mfu 0.08%
+iter 30: loss 2.6094, time 4698.31ms, mfu 0.08%
+iter 40: loss 2.5535, time 4047.33ms, mfu 0.08%
+iter 50: loss 2.5237, time 4182.13ms, mfu 0.09%
+iter 60: loss 2.5046, time 4290.34ms, mfu 0.09%
+iter 70: loss 2.4889, time 4071.43ms, mfu 0.09%
+iter 80: loss 2.4647, time 4271.86ms, mfu 0.09%
+iter 90: loss 2.4586, time 4140.51ms, mfu 0.09%
+iter 100: loss 2.4558, time 4090.21ms, mfu 0.09%
+iter 110: loss 2.4477, time 4198.45ms, mfu 0.09%
+iter 120: loss 2.4365, time 4188.09ms, mfu 0.09%
+iter 130: loss 2.4185, time 4357.84ms, mfu 0.09%
+iter 140: loss 2.4315, time 4435.79ms, mfu 0.09%
+iter 150: loss 2.3838, time 4168.18ms, mfu 0.09%
+iter 160: loss 2.3597, time 4629.08ms, mfu 0.09%
+iter 170: loss 2.3292, time 4520.35ms, mfu 0.09%
+iter 180: loss 2.2825, time 4158.61ms, mfu 0.09%
+iter 190: loss 2.2682, time 4507.50ms, mfu 0.09%
+iter 200: loss 2.2122, time 4129.75ms, mfu 0.09%
+iter 210: loss 2.2025, time 4049.26ms, mfu 0.09%
+iter 220: loss 2.1247, time 4265.24ms, mfu 0.09%
+iter 230: loss 2.1118, time 4373.59ms, mfu 0.09%
+iter 240: loss 2.0739, time 4282.55ms, mfu 0.09%
+step 250: train loss 1.9647, val loss 2.0639
+saving checkpoint to out-shakespeare-training-duration
+iter 250: loss 2.0345, time 281180.51ms, mfu 0.08%
+iter 260: loss 1.9887, time 4123.32ms, mfu 0.08%
+iter 270: loss 1.9641, time 4425.69ms, mfu 0.08%
+iter 280: loss 1.9065, time 4360.44ms, mfu 0.08%
+iter 290: loss 1.9197, time 4020.49ms, mfu 0.08%
+iter 300: loss 1.9178, time 4271.69ms, mfu 0.08%
+iter 310: loss 1.8933, time 4116.51ms, mfu 0.08%
+iter 320: loss 1.8836, time 4236.19ms, mfu 0.08%
+iter 330: loss 1.8118, time 4097.37ms, mfu 0.08%
+iter 340: loss 1.8070, time 4065.39ms, mfu 0.09%
+iter 350: loss 1.8010, time 4252.70ms, mfu 0.09%
+iter 360: loss 1.7795, time 4075.04ms, mfu 0.09%
+iter 370: loss 1.7371, time 4124.29ms, mfu 0.09%
+iter 380: loss 1.7303, time 4146.85ms, mfu 0.09%
+iter 390: loss 1.7526, time 4269.69ms, mfu 0.09%
+iter 400: loss 1.7197, time 4274.01ms, mfu 0.09%
+iter 410: loss 1.7191, time 4189.96ms, mfu 0.09%
+iter 420: loss 1.7301, time 4074.51ms, mfu 0.09%
+iter 430: loss 1.6882, time 4077.12ms, mfu 0.09%
+iter 440: loss 1.6488, time 4251.08ms, mfu 0.09%
+iter 450: loss 1.6828, time 4243.48ms, mfu 0.09%
+iter 460: loss 1.6195, time 4093.31ms, mfu 0.09%
+iter 470: loss 1.6316, time 4294.94ms, mfu 0.09%
+iter 480: loss 1.6329, time 4272.91ms, mfu 0.09%
+iter 490: loss 1.6095, time 4167.70ms, mfu 0.09%
+step 500: train loss 1.5362, val loss 1.7141
+saving checkpoint to out-shakespeare-training-duration
+iter 500: loss 1.6305, time 279822.74ms, mfu 0.08%
+iter 510: loss 1.6222, time 4163.42ms, mfu 0.08%
+iter 520: loss 1.5589, time 4289.25ms, mfu 0.08%
+iter 530: loss 1.5737, time 4267.81ms, mfu 0.08%
+iter 540: loss 1.5592, time 4209.66ms, mfu 0.08%
+iter 550: loss 1.5668, time 4321.99ms, mfu 0.08%
+iter 560: loss 1.5376, time 4212.82ms, mfu 0.08%
+iter 570: loss 1.5517, time 4189.88ms, mfu 0.08%
+iter 580: loss 1.5425, time 4255.83ms, mfu 0.08%
+iter 590: loss 1.4873, time 4142.70ms, mfu 0.08%
+iter 600: loss 1.4986, time 4245.02ms, mfu 0.09%
+iter 610: loss 1.5149, time 4187.18ms, mfu 0.09%
+iter 620: loss 1.5100, time 4934.09ms, mfu 0.08%
+iter 630: loss 1.5191, time 4138.52ms, mfu 0.09%
+iter 640: loss 1.4940, time 4187.27ms, mfu 0.09%
+iter 650: loss 1.4985, time 4238.90ms, mfu 0.09%
+iter 660: loss 1.4844, time 4123.51ms, mfu 0.09%
+iter 670: loss 1.5049, time 4365.55ms, mfu 0.09%
+iter 680: loss 1.4628, time 4232.81ms, mfu 0.09%
+iter 690: loss 1.4489, time 4215.90ms, mfu 0.09%
+iter 700: loss 1.4641, time 4417.85ms, mfu 0.09%
+iter 710: loss 1.4489, time 4267.36ms, mfu 0.09%
+iter 720: loss 1.4659, time 4247.83ms, mfu 0.09%
+iter 730: loss 1.4756, time 4308.97ms, mfu 0.09%
+iter 740: loss 1.4649, time 4344.68ms, mfu 0.09%
+step 750: train loss 1.3685, val loss 1.5905
+saving checkpoint to out-shakespeare-training-duration
+iter 750: loss 1.4742, time 285741.59ms, mfu 0.08%
+iter 760: loss 1.4494, time 4208.25ms, mfu 0.08%
+iter 770: loss 1.3842, time 4214.56ms, mfu 0.08%
+iter 780: loss 1.4407, time 4274.64ms, mfu 0.08%
+iter 790: loss 1.4263, time 4412.17ms, mfu 0.08%
+iter 800: loss 1.4231, time 4164.41ms, mfu 0.08%
+iter 810: loss 1.4501, time 4256.33ms, mfu 0.08%
+iter 820: loss 1.4059, time 4300.63ms, mfu 0.08%
+iter 830: loss 1.4198, time 4282.73ms, mfu 0.08%
+iter 840: loss 1.4240, time 4250.66ms, mfu 0.08%
+iter 850: loss 1.3797, time 4261.00ms, mfu 0.08%
+iter 860: loss 1.3882, time 4292.51ms, mfu 0.08%
+iter 870: loss 1.4157, time 4187.97ms, mfu 0.08%
+iter 880: loss 1.3661, time 4418.85ms, mfu 0.08%
+iter 890: loss 1.4006, time 4237.22ms, mfu 0.09%
+iter 900: loss 1.3316, time 4257.38ms, mfu 0.09%
+iter 910: loss 1.3943, time 4372.95ms, mfu 0.09%
+iter 920: loss 1.3989, time 4621.71ms, mfu 0.08%
+iter 930: loss 1.3970, time 4454.16ms, mfu 0.08%
+iter 940: loss 1.3499, time 4482.25ms, mfu 0.08%
+iter 950: loss 1.3518, time 4223.94ms, mfu 0.08%
+iter 960: loss 1.3395, time 4703.15ms, mfu 0.08%
+iter 970: loss 1.3219, time 4240.29ms, mfu 0.08%
+iter 980: loss 1.3732, time 4341.14ms, mfu 0.08%
+iter 990: loss 1.3314, time 4596.43ms, mfu 0.08%
+step 1000: train loss 1.2670, val loss 1.5084
+saving checkpoint to out-shakespeare-training-duration
+iter 1000: loss 1.3457, time 290013.82ms, mfu 0.08%
